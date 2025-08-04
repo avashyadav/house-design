@@ -1,0 +1,70 @@
+/* General font setup */
+body {
+    font-family: Verdana, Geneva, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Navigation Bar */
+.header {
+    width: 100%;
+    height: 60px;
+    background-color: red;
+    border: 0;
+    cellspacing: 5px;
+    cellpadding: 5px;
+}
+
+.nav-table {
+    width: 576px;
+    margin: 0 auto;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-text {
+    color: white;
+}
+
+/* Top bar with site name and phone */
+.top-bar {
+    width: 100%;
+    height: 150px;
+    background-color: #F0F0F0;
+    cellspacing: 5px;
+    cellpadding: 5px;
+}
+
+.left-text, .right-text {
+    color: black;
+    font-size: 20px;
+    padding: 20px;
+}
+
+/* Image banner */
+.image-container {
+    width: 100%;
+    height: 60px;
+    background-color: white;
+    cellspacing: 5px;
+    cellpadding: 5px;
+}
+
+/* Slogan section */
+.slogan-section {
+    width: 100%;
+    height: 60px;
+    background-color: #F0F0F0;
+    cellspacing: 5px;
+    cellpadding: 5px;
+}
+
+.slogan {
+    color: black;
+    font-size: 24px;
+    text-align: center;
+    font-family: Verdana, Geneva, sans-serif;
+}
